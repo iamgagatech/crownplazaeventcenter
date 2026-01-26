@@ -1,0 +1,22 @@
+/* Gold borders for the inputs to match the brand */
+
+.border-gold {
+  border: 1px solid #B8860B !important;
+}
+
+/* Subtle entrance animation */
+
+#wa-bubble {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Make the button "pop" but look professional */
+
+#wa-toggle {
+  transition: transform 0.2s;
+}
+
+#wa-toggle:hover {
+  transform: scale(1.1);
+}
+

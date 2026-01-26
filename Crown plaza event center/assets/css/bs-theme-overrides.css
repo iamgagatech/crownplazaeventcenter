@@ -1,0 +1,76 @@
+:root, [data-bs-theme=light] {
+  --bs-primary: #15274b;
+  --bs-primary-rgb: 21,39,75;
+  --bs-primary-text-emphasis: #08101E;
+  --bs-primary-bg-subtle: #D0D4DB;
+  --bs-primary-border-subtle: #A1A9B7;
+  --bs-secondary: #d7b364;
+  --bs-secondary-rgb: 215,179,100;
+  --bs-secondary-text-emphasis: #564828;
+  --bs-secondary-bg-subtle: #F7F0E0;
+  --bs-secondary-border-subtle: #EFE1C1;
+  --bs-body-font-family: Inter, sans-serif;
+}
+
+.btn-primary {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #15274b;
+  --bs-btn-border-color: #15274b;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #122140;
+  --bs-btn-hover-border-color: #111F3C;
+  --bs-btn-focus-shadow-rgb: 220,223,228;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #111F3C;
+  --bs-btn-active-border-color: #101D38;
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: #15274b;
+  --bs-btn-disabled-border-color: #15274b;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #15274b;
+  --bs-btn-border-color: #15274b;
+  --bs-btn-focus-shadow-rgb: 21,39,75;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #15274b;
+  --bs-btn-hover-border-color: #15274b;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #15274b;
+  --bs-btn-active-border-color: #15274b;
+  --bs-btn-disabled-color: #15274b;
+  --bs-btn-disabled-bg: transparent;
+  --bs-btn-disabled-border-color: #15274b;
+}
+
+.btn-secondary {
+  --bs-btn-color: #000000;
+  --bs-btn-bg: #d7b364;
+  --bs-btn-border-color: #d7b364;
+  --bs-btn-hover-color: #000000;
+  --bs-btn-hover-bg: #DDBE7B;
+  --bs-btn-hover-border-color: #DBBB74;
+  --bs-btn-focus-shadow-rgb: 32,27,15;
+  --bs-btn-active-color: #000000;
+  --bs-btn-active-bg: #DFC283;
+  --bs-btn-active-border-color: #DBBB74;
+  --bs-btn-disabled-color: #000000;
+  --bs-btn-disabled-bg: #d7b364;
+  --bs-btn-disabled-border-color: #d7b364;
+}
+
+.btn-outline-secondary {
+  --bs-btn-color: #d7b364;
+  --bs-btn-border-color: #d7b364;
+  --bs-btn-focus-shadow-rgb: 215,179,100;
+  --bs-btn-hover-color: #000000;
+  --bs-btn-hover-bg: #d7b364;
+  --bs-btn-hover-border-color: #d7b364;
+  --bs-btn-active-color: #000000;
+  --bs-btn-active-bg: #d7b364;
+  --bs-btn-active-border-color: #d7b364;
+  --bs-btn-disabled-color: #d7b364;
+  --bs-btn-disabled-bg: transparent;
+  --bs-btn-disabled-border-color: #d7b364;
+}
+
