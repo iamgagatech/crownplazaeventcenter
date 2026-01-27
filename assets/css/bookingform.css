@@ -57,3 +57,28 @@
   animation: ping 1.5s cubic-bezier(0, 0, 0.2, 1) infinite;
 }
 
+/* Section wrapper */
+
+.map-section {
+  width: 100%;
+}
+
+/* Mobile-first map wrapper */
+
+.map-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+/* Make iframe fill the wrapper */
+
+/* Desktop behavior */
+
+@media (min-width: 768px) {
+  .map-wrapper {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+}
+
