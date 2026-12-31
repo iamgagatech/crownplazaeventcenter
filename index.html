@@ -1,213 +1,726 @@
 <!DOCTYPE html>
-<html data-bs-theme="light" lang="en">
-
+<html lang="en-NG" class="no-js">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
-    <title>Crown Plaza | Home Page</title>
-    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter&amp;display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Playfair&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/bs-theme-overrides.css">
-    <link rel="stylesheet" href="assets/css/aos.min.css">
-    <link rel="stylesheet" href="assets/css/animate.min.css">
-    <link rel="stylesheet" href="assets/css/bookingform.css">
-    <link rel="stylesheet" href="assets/css/Features-Large-Icons-icons.css">
-    <link rel="stylesheet" href="assets/css/Loading-Page-Animation.css">
-    <link rel="stylesheet" href="assets/css/Ludens---5-Multiple-Cards-inside-Show.css">
-    <link rel="stylesheet" href="assets/css/sisdedWhatsapp.css">
-    <link rel="stylesheet" href="assets/css/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Crown Plaza Events Centre | Event Hall in Itire, Surulere, Lagos</title>
+  <meta name="description" content="Crown Plaza Events Centre — a two-level event hall at 157 Ijesha Road, Itire, Surulere, Lagos. Air-conditioned hall, gallery, stage and standby power.">
+  <!-- Launch note: replace crownplazaeventscentre.com with the live domain here,
+       in the og/twitter tags below, in the JSON-LD block, and in sitemap.xml + robots.txt -->
+  <link rel="canonical" href="https://crownplazaeventscentre.com/">
+
+  <meta name="theme-color" content="#15274b">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Crown Plaza Events Centre">
+  <meta property="og:title" content="Crown Plaza Events Centre | Event Hall in Surulere, Lagos">
+  <meta property="og:description" content="A two-level event centre on Ijesha Road, Itire — air-conditioned hall, upper gallery, stage and standby power. Weddings, remembrance receptions, corporate days.">
+  <meta property="og:url" content="https://crownplazaeventscentre.com/">
+  <meta property="og:image" content="https://crownplazaeventscentre.com/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Crown Plaza hall lit in blue for an evening reception, with chandeliers above round tables.">
+  <meta property="og:locale" content="en_NG">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Crown Plaza Events Centre | Event Hall in Surulere, Lagos">
+  <meta name="twitter:description" content="A two-level event centre on Ijesha Road, Itire — air-conditioned hall, upper gallery, stage and standby power.">
+  <meta name="twitter:image" content="https://crownplazaeventscentre.com/assets/img/og-image.jpg">
+
+  <!-- Icons -->
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/img/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/icons/apple-touch-icon.png">
+
+  <!-- Fonts: self-hosted, preloaded to avoid a flash of fallback text -->
+  <link rel="preload" href="assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fraunces-latin-wght-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Hero image is the largest paint; fetch it first -->
+  <link rel="preload" as="image" href="assets/img/venue/blue-hall-1280.webp"
+        imagesrcset="assets/img/venue/blue-hall-640.webp 640w, assets/img/venue/blue-hall-960.webp 960w, assets/img/venue/blue-hall-1280.webp 1280w, assets/img/venue/blue-hall-1920.webp 1920w"
+        imagesizes="100vw">
+
+  <link rel="stylesheet" href="assets/css/site.css">
+
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EventVenue",
+    "@id": "https://crownplazaeventscentre.com/#venue",
+    "name": "Crown Plaza Events Centre",
+    "description": "Two-level event centre in Itire, Surulere, Lagos, with an air-conditioned main hall, an upper gallery and a meeting hall for weddings, remembrance receptions, birthdays and corporate events.",
+    "url": "https://crownplazaeventscentre.com/",
+    "logo": "https://crownplazaeventscentre.com/assets/img/logo.png",
+    "image": [
+      "https://crownplazaeventscentre.com/assets/img/og-image.jpg",
+      "https://crownplazaeventscentre.com/assets/img/venue/white-aisle-1280.webp"
+    ],
+    "telephone": "+2347088223918",
+    "maximumAttendeeCapacity": 500,
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "157 Ijesha Road, Itire",
+      "addressLocality": "Surulere",
+      "addressRegion": "Lagos",
+      "postalCode": "101241",
+      "addressCountry": "NG"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 6.5015824,
+      "longitude": 3.3302842
+    },
+    "hasMap": "https://www.google.com/maps/place/crown+plaza+events+centre/@6.5015824,3.3302842,17z",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "18:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    ],
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Air conditioning", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Standby generator", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Stage and screen", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "On-site parking", "value": true }
+    ],
+    "areaServed": { "@type": "City", "name": "Lagos" }
+  }
+  </script>
 </head>
 
-<body>
-    <div id="loading" class="hidden">
-        <div class="d-flex d-xxl-flex justify-content-center align-items-center justify-content-xxl-center" style="width: 100%;height: 100vh;position: absolute;"><img class="img-fluid" id="loader" src="assets/img/Loading.gif"></div>
-    </div><div class="fixed-bottom p-3 text-end" style="z-index: 2000;">
-    <a href="https://wa.me/2347088223918?text=Hello%20Crown%20Plaza%20Management,%20I%20am%20visiting%20your%20website%20and%20would%20like%20to%20make%20an%20inquiry." 
-       target="_blank" 
-       class="btn btn-success rounded-circle shadow-lg p-3 whatsapp-pulse" 
-       style="width: 65px; height: 65px; background-color: #25D366; border: 4px solid white; display: inline-flex; align-items: center; justify-content: center;">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" style="width: 35px; height: 35px;">
-    </a>
-    <span class="position-absolute top-0 start-100 translate-middle p-2 bg-danger border border-light rounded-circle animate-ping"></span>
-</div>
+<body data-whatsapp="2347088223918">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <nav class="navbar navbar-expand-lg sticky-top bg-secondary bg-opacity-75 bg-gradient py-3 navbarCustom pb-2">
-        <div class="container"><a class="navbar-brand d-flex align-items-center" href="/"><img src="assets/img/Crown_Plaza_Events_Center_Logo_%20(1).png" height="auto" style="width: clamp(70px, 10vw, 100px);"><span class="text-break text-uppercase brandName">Crown Plaza&nbsp;</span><span class="text-break text-uppercase hideForSmallScreen brandName">Event C.</span></a><button data-bs-toggle="collapse" class="navbar-toggler border-0" data-bs-target="#navcol-3"><span class="border-0 visually-hidden">Toggle navigation</span><svg xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 24 24" height="1em" viewBox="0 0 24 24" width="1em" fill="currentColor" class="text-info" style="font-size: 36px;">
-                    <g>
-                        <rect fill="none" height="24" width="24"></rect>
-                    </g>
-                    <g>
-                        <g>
-                            <polygon points="18,6.41 16.59,5 12,9.58 7.41,5 6,6.41 12,12.41"></polygon>
-                            <polygon points="18,13 16.59,11.59 12,16.17 7.41,11.59 6,13 12,19"></polygon>
-                        </g>
-                    </g>
-                </svg></button>
-            <div class="collapse navbar-collapse text-center" id="navcol-3">
-                <ul class="navbar-nav mx-auto">
-                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">Third Item</a></li>
-                </ul><a class="btn btn-primary border rounded btn-dynamic-glow" role="button" href="#bookingQA">check AVAILABILITY&nbsp;</a>
-            </div>
-        </div>
+  <header class="site-header" id="site-header">
+    <div class="u-container header-inner">
+      <a class="brand" href="#top">
+        <img class="brand__mark" src="assets/img/logo.png" width="160" height="160" alt="">
+        <span class="brand__text">
+          <span class="brand__name">Crown Plaza</span>
+          <span class="brand__sub">Events Centre</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#venue">The venue</a></li>
+          <li><a href="#spaces">The spaces</a></li>
+          <li><a href="#visit">Visit</a></li>
+          <li><a href="#questions">Questions</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+2347088223918">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M4.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 2.5 5.7 2 2 0 0 1 4.5 3.5Z" stroke-linejoin="round"/>
+          </svg>
+          0708&nbsp;822&nbsp;3918
+        </a>
+        <a class="btn" href="#availability">Check availability</a>
+      </div>
+
+      <button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="site-menu">
+        Menu
+        <span class="menu-toggle__box" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile navigation -->
+  <div class="menu" id="site-menu" hidden>
+    <nav aria-label="Mobile">
+      <ul class="menu__links">
+        <li><a href="#venue">The venue</a></li>
+        <li><a href="#spaces">The spaces</a></li>
+        <li><a href="#availability">Availability</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a href="#questions">Questions</a></li>
+      </ul>
     </nav>
-    <section>
-        <div data-bss-parallax-bg="true" style="height: 600px;background-image: url(&quot;assets/img/2151481466.webp&quot;);background-position: center;background-size: cover;">
-            <div class="container h-100">
-                <div class="row h-100">
-                    <div class="col-md-6 text-start text-md-start d-flex d-sm-flex d-md-flex justify-content-center align-items-center justify-content-md-start align-items-md-center justify-content-xl-center">
-                        <div style="max-width: 440px;">
-                            <h1 class="text-uppercase fw-bold text-white enhanceText" data-aos="fade-up">The Best Place for Your&nbsp;<span class="text-secondary typed-text"></span>&nbsp;</h1>
-                            <p class="text-white-50 my-3 enhanceText">Luxury event spaces located in the city center. Ideal for weddings, annual general meetings, and private parties.</p><a class="btn btn-info btn-lg me-2" role="button" href="#">Gallery</a><button class="btn btn-primary border rounded bounce animated btn-dynamic-glow" type="button" data-bs-target="#reserve" data-bs-toggle="modal">reserve&nbsp;<svg xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 24 24" width="1em" fill="currentColor" style="font-size: 22px;">
-                                    <path d="M0 0h24v24H0z" fill="none"></path>
-                                    <path d="M16.53 11.06L15.47 10l-4.88 4.88-2.12-2.12-1.06 1.06L10.59 17l5.94-5.94zM19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11z"></path>
-                                </svg></button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section style="padding-top: 40px;">
-        <div class="container" style="text-align: center;">
-            <h2>Featured Halls</h2>
-        </div>
-        <div class="row justify-content-center" style="margin-right: 0px;margin-left: 0px;">
-            <div class="col-sm-6 col-lg-4 px-3" data-aos="zoom-in" style="margin-top:35px">
-                <div class="card clean-card text-center boxForHall"><img class="card-img-top w-100 d-block" src="assets/img/9873.webp">
-                    <div class="card-body info">
-                        <h4 class="text-secondary card-title">The Premium Hall</h4>
-                        <p class="card-text">Capacity: 1,000+ Guests. Fully Air-Conditioned. VIP Changing Rooms</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-sm-6 col-lg-4 px-3" data-aos="zoom-in" style="margin-top:35px">
-                <div class="card clean-card text-center"><img class="card-img-top w-100 d-block" src="assets/img/8033.webp">
-                    <div class="card-body info">
-                        <h4 class="text-secondary card-title">The Classic Hall</h4>
-                        <p class="card-text">Capacity: 400 guests. Ideal for seminars and small celebrations.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-sm-6 col-lg-4 px-3" data-aos="zoom-in" style="margin-top:35px">
-                <div class="card clean-card text-center"><img class="card-img-top w-100 d-block" src="assets/img/6708.webp">
-                    <div class="card-body info">
-                        <h4 class="text-secondary card-title">The Meeting Hall</h4>
-                        <p class="card-text">Capacity: 1,000+ Guests. Fully Air-Conditioned. VIP Changing Rooms</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-sm-6 col-lg-4 px-3" data-aos="zoom-in" style="margin-top:35px">
-                <div class="card clean-card text-center"><img class="card-img-top w-100 d-block" src="assets/img/9873.webp">
-                    <div class="card-body info">
-                        <h4 class="text-secondary card-title">The Premium Hall</h4>
-                        <p class="card-text">Capacity: 1,000+ Guests. Fully Air-Conditioned. VIP Changing Rooms</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <div class="container py-4 py-xl-5">
-        <div class="row">
-            <div class="col-md-8 col-xl-6 mx-auto p-4">
-                <h2 class="text-center mb-4">Why Choose Us</h2>
-                <div class="d-flex align-items-center align-items-md-start align-items-xl-center">
-                    <div class="bs-icon-xl bs-icon-circle bs-icon-primary d-flex flex-shrink-0 justify-content-center align-items-center me-4 d-inline-block bs-icon xl"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" class="bi bi-lightning-fill text-secondary">
-                            <path d="M5.52.359A.5.5 0 0 1 6 0h4a.5.5 0 0 1 .474.658L8.694 6H12.5a.5.5 0 0 1 .395.807l-7 9a.5.5 0 0 1-.873-.454L6.823 9.5H3.5a.5.5 0 0 1-.48-.641z"></path>
-                        </svg></div>
-                    <div>
-                        <h4>24/7 Guaranteed Power</h4>
-                        <p>Heavy-duty standby generators to ensure your party never stops</p>
-                    </div>
-                </div>
-                <hr class="my-5">
-                <div class="d-flex align-items-center align-items-md-start align-items-xl-center">
-                    <div class="bs-icon-xl bs-icon-circle bs-icon-primary d-flex flex-shrink-0 justify-content-center align-items-center order-last ms-4 d-inline-block bs-icon xl"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" class="bi bi-car-front-fill text-secondary">
-                            <path d="M2.52 3.515A2.5 2.5 0 0 1 4.82 2h6.362c1 0 1.904.596 2.298 1.515l.792 1.848c.075.175.21.319.38.404.5.25.855.715.965 1.262l.335 1.679c.033.161.049.325.049.49v.413c0 .814-.39 1.543-1 1.997V13.5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-1.338c-1.292.048-2.745.088-4 .088s-2.708-.04-4-.088V13.5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-1.892c-.61-.454-1-1.183-1-1.997v-.413a2.5 2.5 0 0 1 .049-.49l.335-1.68c.11-.546.465-1.012.964-1.261a.807.807 0 0 0 .381-.404l.792-1.848ZM3 10a1 1 0 1 0 0-2 1 1 0 0 0 0 2m10 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2M6 8a1 1 0 0 0 0 2h4a1 1 0 1 0 0-2zM2.906 5.189a.51.51 0 0 0 .497.731c.91-.073 3.35-.17 4.597-.17 1.247 0 3.688.097 4.597.17a.51.51 0 0 0 .497-.731l-.956-1.913A.5.5 0 0 0 11.691 3H4.309a.5.5 0 0 0-.447.276L2.906 5.19Z"></path>
-                        </svg></div>
-                    <div>
-                        <h4>Secure Parking</h4>
-                        <p>Enjoy a spacious area with 24-hour armed security for your peace of mind!</p>
-                    </div>
-                </div>
-                <hr class="my-5">
-                <div class="d-flex align-items-center align-items-md-start align-items-xl-center">
-                    <div class="bs-icon-xl bs-icon-circle bs-icon-primary d-flex flex-shrink-0 justify-content-center align-items-center me-4 d-inline-block bs-icon xl"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" class="bi bi-lightbulb text-secondary">
-                            <path d="M2 6a6 6 0 1 1 10.174 4.31c-.203.196-.359.4-.453.619l-.762 1.769A.5.5 0 0 1 10.5 13a.5.5 0 0 1 0 1 .5.5 0 0 1 0 1l-.224.447a1 1 0 0 1-.894.553H6.618a1 1 0 0 1-.894-.553L5.5 15a.5.5 0 0 1 0-1 .5.5 0 0 1 0-1 .5.5 0 0 1-.46-.302l-.761-1.77a1.964 1.964 0 0 0-.453-.618A5.984 5.984 0 0 1 2 6m6-5a5 5 0 0 0-3.479 8.592c.263.254.514.564.676.941L5.83 12h4.342l.632-1.467c.162-.377.413-.687.676-.941A5 5 0 0 0 8 1"></path>
-                        </svg></div>
-                    <div>
-                        <h4>Exotic Lighting</h4>
-                        <p>The built-in mood lighting helps you save on additional decor expenses.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <div class="menu__foot">
+      <p class="menu__address">157 Ijesha Road, Itire<br>Surulere, Lagos 101241</p>
+      <a class="btn btn--block" href="https://wa.me/2347088223918?text=Hello%20Crown%20Plaza%2C%20I%27d%20like%20to%20enquire%20about%20booking%20the%20hall." target="_blank" rel="noopener">Message us on WhatsApp</a>
+      <a class="link-arrow" href="tel:+2347088223918">Call&nbsp;0708&nbsp;822&nbsp;3918</a>
     </div>
-    <div class="card border-0 shadow-lg rounded-4 overflow-hidden" id="bookingQA" style="max-width:550px;margin:auto;">
-        <div class="text-center p-4 headCard">
-            <h4 class="mb-1">Quick Booking Assistant</h4>
-            <p class="small mb-0 opacity-75">Get a quote from Crown Plaza in 30 seconds</p>
-        </div>
-        <div class="card-body p-4">
-            <div class="progress mb-4" style="height:6px;">
-                <div class="bg-warning progress-bar" id="booking-progress" role="progressbar" style="width:33%;"></div>
-            </div>
-            <form id="bookingForm">
-                <div class="step" id="step1"><label class="form-label fw-bold">1. What are you planning?</label>
-                    <div class="d-grid gap-2"><input type="radio" checked="" class="btn-check" id="wedding" name="event_type" value="Wedding"><label class="text-start btn btn-outline-secondary p-3" for="wedding">💍 Wedding Ceremony</label><input type="radio" class="btn-check" id="funeral" name="event_type" value="Funeral/Remembrance"><label class="text-start btn btn-outline-secondary p-3" for="funeral">🕊️ Funeral / Remembrance</label><input type="radio" class="btn-check" id="corporate" name="event_type" value="Corporate Event"><label class="text-start btn btn-outline-secondary p-3" for="corporate">💼 Corporate / AGM</label></div><button class="btn btn-primary mt-4 w-100 py-2 next-btn" type="button">Next Step</button>
-                </div>
-                <div class="d-none step" id="step2"><label class="form-label fw-bold">2. Select your preferred date</label><input class="form-control form-control-lg form-control mb-3" type="date" id="event_date" required="">
-                    <div class="d-flex gap-2"><button class="btn btn-light w-50 prev-btn" type="button">Back</button><button class="btn btn-primary w-50 next-btn" type="button">Next Step</button></div>
-                </div>
-                <div class="d-none step" id="step3"><label class="form-label fw-bold">3. Estimated number of guests?</label><select class="form-select form-select-lg form-select mb-3" id="guest_count">
-                        <option value="Under 200">Under 200 Guests</option>
-                        <option value="200 - 500">200 - 500 Guests</option>
-                        <option value="500 - 1000">500 - 1000 Guests (Premium Hall)</option>
-                        <option value="Above 1000">Above 1000 Guests</option>
-                    </select>
-                    <div class="d-flex gap-2"><button class="btn btn-light w-50 prev-btn" type="button">Back</button><button class="btn btn-success w-50 py-2" type="submit">Generate Quote</button></div>
-                </div>
-            </form>
-        </div>
-    </div>
-    <section class="position-relative py-4 py-xl-5">
-        <div class="container position-relative">
-            <div class="row">
-                <div class="col"><section class="map-section">
-    <div class="map-wrapper">
-      <iframe
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14067.450539048627!2d3.328065425695947!3d6.507970086309392!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8fe96078c57b%3A0x3e2d44c22a0d57b4!2scrown%20plaza%20events%20centre!5e1!3m2!1sen!2sng!4v1769510240342!5m2!1sen!2sng"
-        loading="lazy"
-        allowfullscreen
-        referrerpolicy="no-referrer-when-downgrade">
-      </iframe>
-    </div>
-  </section></div>
-                <div class="col-md-6 col-xl-4">
-                    <div>
-                        <form class="p-3 p-xl-4" method="post">
-                            <h4>Contact us</h4>
-                            <p class="text-muted">Get in touch with us and our team would respond promptly</p>
-                            <div class="mb-3"><label class="form-label" for="name">Name</label><input class="form-control" type="text" id="name" name="name"></div>
-                            <div class="mb-3"><label class="form-label" for="email">Email</label><input class="form-control" type="email" id="email" name="email"></div>
-                            <div class="mb-3"><label class="form-label" for="message">Message</label><textarea class="form-control" id="message" name="message" rows="6"></textarea></div>
-                            <div class="mb-3"><button class="btn btn-primary" type="submit">Send </button></div>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
-    <script src="assets/js/aos.min.js"></script>
-    <script src="assets/js/bs-init.js"></script>
-    <script src="assets/js/bookingAssitance.js"></script>
-    <script src="assets/js/Card-hover-affect-2-card-1.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-    <script src="assets/js/Loading-Page-Animation-loading-animation-load.js"></script>
-    <script src="assets/js/myjscript.js"></script>
-</body>
+  </div>
 
+  <main id="main">
+    <span id="top"></span>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <img
+          src="assets/img/venue/blue-hall-1280.webp"
+          srcset="assets/img/venue/blue-hall-640.webp 640w, assets/img/venue/blue-hall-960.webp 960w, assets/img/venue/blue-hall-1280.webp 1280w, assets/img/venue/blue-hall-1920.webp 1920w"
+          sizes="100vw"
+          width="1500" height="1000" alt=""
+          fetchpriority="high" decoding="async">
+      </div>
+      <div class="hero__scrim"></div>
+
+      <div class="u-container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">157 Ijesha Road · Itire, Surulere</p>
+          <h1 id="hero-title">Where Lagos <em>celebrates</em>.</h1>
+          <p class="hero__lede">A two-level event centre with a fully air-conditioned hall, a gallery above it and a meeting hall for working days — in the middle of Ijesha Road.</p>
+          <div class="hero__actions">
+            <a class="btn btn--gold" href="#availability">Check your date</a>
+            <a class="btn btn--outline" href="tel:+2347088223918">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M4.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 2.5 5.7 2 2 0 0 1 4.5 3.5Z" stroke-linejoin="round"/>
+              </svg>
+              Call&nbsp;the&nbsp;office
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__facts">
+        <div class="u-container">
+          <ul>
+            <li>
+              <span class="fact__value">Up to 500</span>
+              <span class="fact__label">Seated guests</span>
+            </li>
+            <li>
+              <span class="fact__value">Hall + gallery</span>
+              <span class="fact__label">Two levels</span>
+            </li>
+            <li>
+              <span class="fact__value">Air-conditioned</span>
+              <span class="fact__label">Throughout</span>
+            </li>
+            <li>
+              <span class="fact__value">Standby power</span>
+              <span class="fact__label">On site</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= THE VENUE ================= -->
+    <section class="section section--paper" id="venue" aria-labelledby="venue-title">
+      <div class="u-container">
+        <div class="split">
+          <div class="split__aside">
+            <p class="eyebrow">The venue</p>
+            <h2 class="h-aside" id="venue-title">Built for the way Lagos celebrates.</h2>
+
+            <aside class="note" aria-labelledby="parking-note-title">
+              <h3 id="parking-note-title">Parking, honestly</h3>
+              <p>There is room for only a handful of cars on the property. Most guests park along Ijesha Road or at the school about 40 metres away. We talk every client through this before their date, so you can brief your guests early.</p>
+            </aside>
+
+            <figure class="aside-figure">
+              <img
+                src="assets/img/venue/detail-ceiling-800.webp"
+                srcset="assets/img/venue/detail-ceiling-400.webp 400w, assets/img/venue/detail-ceiling-800.webp 800w"
+                sizes="(min-width: 920px) 26vw, (min-width: 560px) 60vw, 100vw"
+                width="800" height="1000" loading="lazy" decoding="async"
+                alt="Chandeliers and moulded ceiling above a table set for dinner.">
+              <figcaption>The ceiling does half the decorating.</figcaption>
+            </figure>
+          </div>
+
+          <div>
+            <div class="prose">
+              <p>The building is two storeys: the hall on the ground floor with the gallery above it, and a separate meeting hall for the smaller, working days.</p>
+              <p>Inside, the hall is fully air-conditioned and lit for evening receptions, with a raised stage and a screen. Standby generators keep the sound, lighting and cooling running when the power goes. Restrooms sit on the same level and are kept clean — the detail guests actually notice.</p>
+              <p>We host white weddings and traditional engagements, remembrance and funeral receptions, birthdays, church programmes and corporate days, from AGMs to training sessions.</p>
+            </div>
+
+            <dl class="spec-list">
+              <div>
+                <dt>Address</dt>
+                <dd>157 Ijesha Road, Itire<span>Surulere, Lagos 101241</span></dd>
+              </div>
+              <div>
+                <dt>Capacity</dt>
+                <dd>Up to 500 seated<span>Depends on your layout — we confirm for your set-up</span></dd>
+              </div>
+              <div>
+                <dt>Spaces</dt>
+                <dd>Hall, gallery and meeting hall<span>On two levels of one building</span></dd>
+              </div>
+              <div>
+                <dt>Comfort</dt>
+                <dd>Fully air-conditioned<span>Restrooms on site</span></dd>
+              </div>
+              <div>
+                <dt>Power</dt>
+                <dd>Standby generators<span>Sound, lighting and cooling stay on</span></dd>
+              </div>
+              <div>
+                <dt>Parking</dt>
+                <dd>Limited on-site parking<span>Overflow parking on Ijesha Road</span></dd>
+              </div>
+              <div>
+                <dt>Viewings</dt>
+                <dd>Mon–Fri 8:00–18:30<span>Saturdays 8:00–18:00</span></dd>
+              </div>
+              <div>
+                <dt>Enquiries</dt>
+                <dd><a href="tel:+2347088223918">+234&nbsp;708&nbsp;822&nbsp;3918</a><span>Call or WhatsApp</span></dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= THE SPACES ================= -->
+    <section class="section section--white" id="spaces" aria-labelledby="spaces-title">
+      <div class="u-container">
+        <div class="section-head reveal">
+          <p class="eyebrow">The spaces</p>
+          <h2 id="spaces-title">Three rooms, one address</h2>
+          <p class="lede">The hall carries the big day. The gallery takes the overflow. The meeting hall is for the days when people need to hear each other.</p>
+        </div>
+
+        <article class="space space--inset reveal">
+          <div class="space__media">
+            <figure class="space__figure">
+              <img
+                src="assets/img/venue/white-aisle-1280.webp"
+                srcset="assets/img/venue/white-aisle-640.webp 640w, assets/img/venue/white-aisle-960.webp 960w, assets/img/venue/white-aisle-1280.webp 1280w"
+                sizes="(min-width: 880px) 56vw, 100vw"
+                width="1500" height="1000" loading="lazy" decoding="async"
+                alt="The hall dressed for a wedding: a lit centre aisle between long tables, with the stage and screen at the far end.">
+            </figure>
+            <figure class="space__inset">
+              <img
+                src="assets/img/venue/dinner-hall-960.webp"
+                srcset="assets/img/venue/dinner-hall-640.webp 640w, assets/img/venue/dinner-hall-960.webp 960w, assets/img/venue/dinner-hall-1280.webp 1280w"
+                sizes="(min-width: 880px) 22vw, 100vw"
+                width="1500" height="1000" loading="lazy" decoding="async"
+                alt="The same room set for a dinner: round tables under chandeliers, with warm uplighting on the walls.">
+              <figcaption>Dinner set-up — round tables under the chandeliers.</figcaption>
+            </figure>
+          </div>
+
+          <div class="space__body">
+            <p class="space__label">Ground floor</p>
+            <h3>The Hall</h3>
+            <p>The main room, and the reason people book. Air-conditioned, with a raised stage and screen, and a floor that takes a centre aisle and long tables or a full round-table reception. Restrooms are on the same level.</p>
+            <ul class="space__meta">
+              <li>Up to <strong>500</strong> seated</li>
+              <li>Stage &amp; screen</li>
+              <li>Air-conditioned</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="space space--reverse reveal">
+          <div class="space__media">
+            <figure class="space__figure">
+              <img
+                src="assets/img/venue/meeting-room-1280.webp"
+                srcset="assets/img/venue/meeting-room-640.webp 640w, assets/img/venue/meeting-room-960.webp 960w, assets/img/venue/meeting-room-1280.webp 1280w"
+                sizes="(min-width: 880px) 56vw, 100vw"
+                width="1500" height="1000" loading="lazy" decoding="async"
+                alt="The meeting hall set theatre-style, with rows of chairs facing a screen on the wall.">
+            </figure>
+          </div>
+
+          <div class="space__body">
+            <p class="space__label">Theatre layout</p>
+            <h3>The Meeting Hall</h3>
+            <p>Rows of chairs, daylight and air-conditioning: the room for AGMs, training days, seminars, church meetings and any event where the screen matters more than the dance floor. Smaller groups can have it set boardroom-style.</p>
+            <ul class="space__meta">
+              <li>Theatre or boardroom</li>
+              <li>Natural light</li>
+              <li>Air-conditioned</li>
+            </ul>
+          </div>
+        </article>
+
+        <div class="gallery-band reveal">
+          <div class="panel">
+            <p class="panel__level" aria-hidden="true">02<span>Level two</span></p>
+            <div class="panel__copy">
+              <p class="space__label">Overlooking the hall</p>
+              <h3>The Gallery</h3>
+              <p>Level two looks down on the hall through a railing. It is where overflow guests, camera crews and the family who want the whole picture sit.</p>
+              <p>One thing worth knowing: the railing cuts the sightline further back, so ask for the front rows if watching the floor matters to you. We hold them for you.</p>
+            </div>
+            <ul class="space__meta">
+              <li>Level two</li>
+              <li>Overlooks the hall</li>
+              <li>Reserved on request</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHAT WE HOST ================= -->
+    <section class="section section--navy on-dark" id="occasions" aria-labelledby="occasions-title">
+      <div class="u-container">
+        <div class="occasions-head reveal">
+          <div>
+            <p class="eyebrow">What we host</p>
+            <h2 id="occasions-title">The days we built the hall for</h2>
+          </div>
+          <p class="lede">From the engagement introduction to the remembrance reception, the room changes with your décor, your lighting and your guest list.</p>
+        </div>
+
+        <ul class="occasion-list reveal">
+          <li class="occasion">
+            <h3 class="occasion__name">Weddings &amp; engagements</h3>
+            <p class="occasion__note">White wedding, traditional engagement and the reception that follows.</p>
+          </li>
+          <li class="occasion">
+            <h3 class="occasion__name">Remembrance &amp; funeral receptions</h3>
+            <p class="occasion__note">A calm room for service of songs, family gatherings and tributes.</p>
+          </li>
+          <li class="occasion">
+            <h3 class="occasion__name">Birthdays &amp; anniversaries</h3>
+            <p class="occasion__note">Milestone parties, from 40th to 70th, and everything between.</p>
+          </li>
+          <li class="occasion">
+            <h3 class="occasion__name">Corporate days</h3>
+            <p class="occasion__note">AGMs, seminars, training sessions and product presentations.</p>
+          </li>
+          <li class="occasion">
+            <h3 class="occasion__name">Church &amp; community</h3>
+            <p class="occasion__note">Programmes, thanksgiving services and conventions.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= AVAILABILITY ================= -->
+    <section class="section section--paper" id="availability" aria-labelledby="availability-title">
+      <div class="u-container planner-layout">
+        <div class="planner-layout__intro">
+          <p class="eyebrow">Availability</p>
+          <h2 id="availability-title">Check your date in three questions</h2>
+          <p class="lede">Tell us what you are planning, when, and roughly how many guests. It arrives as a WhatsApp message with your details already written in, and the team replies with availability and a price for your layout.</p>
+
+          <ul class="planner-points">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              No account, no form to fill twice
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Replies during opening hours, 8:00–18:30
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Prices quoted for your layout, not a generic list
+            </li>
+          </ul>
+        </div>
+
+        <div class="planner" id="planner">
+          <div class="planner__top">
+            <p class="planner__count" id="planner-count">Step 1 of 4</p>
+            <p class="planner__status" id="planner-status" role="status" aria-live="polite"></p>
+          </div>
+          <div class="planner__track" aria-hidden="true">
+            <i class="is-done"></i><i></i><i></i><i></i>
+          </div>
+
+          <form id="availability-form" novalidate>
+            <fieldset class="planner__step" data-step="1">
+              <legend tabindex="-1">What are you planning?</legend>
+              <div class="choice-grid choice-grid--two">
+                <label class="choice">
+                  <input type="radio" name="event" value="Wedding or engagement" checked>
+                  <span class="choice__dot" aria-hidden="true"></span>Wedding or engagement
+                </label>
+                <label class="choice">
+                  <input type="radio" name="event" value="Remembrance or funeral reception">
+                  <span class="choice__dot" aria-hidden="true"></span>Remembrance or funeral
+                </label>
+                <label class="choice">
+                  <input type="radio" name="event" value="Corporate day (AGM, seminar or training)">
+                  <span class="choice__dot" aria-hidden="true"></span>Corporate day
+                </label>
+                <label class="choice">
+                  <input type="radio" name="event" value="Birthday or other celebration">
+                  <span class="choice__dot" aria-hidden="true"></span>Birthday or other
+                </label>
+              </div>
+              <div class="planner__actions">
+                <button class="btn btn--gold btn--block" type="button" data-action="next">Continue</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="planner__step" data-step="2" hidden>
+              <legend tabindex="-1">Which date are you looking at?</legend>
+              <div class="field">
+                <label class="field__label" for="event-date">Preferred date</label>
+                <input class="input" type="date" id="event-date" name="date" required aria-describedby="date-hint date-error">
+                <span class="field__hint" id="date-hint">If you are flexible, mention a second date in the WhatsApp message.</span>
+                <p class="field-error" id="date-error" role="alert" hidden>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5" stroke-linecap="round"/></svg>
+                  Choose a date from today onwards.
+                </p>
+              </div>
+              <div class="planner__actions">
+                <button class="btn btn--back" type="button" data-action="back">Back</button>
+                <button class="btn btn--gold" type="button" data-action="next">Continue</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="planner__step" data-step="3" hidden>
+              <legend tabindex="-1">Roughly how many guests?</legend>
+              <div class="field">
+                <label class="field__label" for="guest-count">Guest count</label>
+                <select class="select" id="guest-count" name="guests">
+                  <option value="">Select a range</option>
+                  <option value="Under 100">Under 100</option>
+                  <option value="100 – 250">100 – 250</option>
+                  <option value="250 – 400">250 – 400</option>
+                  <option value="400 – 500">400 – 500</option>
+                  <option value="Over 500">Over 500</option>
+                </select>
+                <span class="field__hint">Rough numbers are fine — we will match the room to your list.</span>
+                <p class="field-error" id="guests-error" role="alert" hidden>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5" stroke-linecap="round"/></svg>
+                  Pick a range so we can suggest the right room.
+                </p>
+              </div>
+              <div class="planner__actions">
+                <button class="btn btn--back" type="button" data-action="back">Back</button>
+                <button class="btn btn--gold" type="button" data-action="next">Continue</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="planner__step" data-step="4" hidden>
+              <legend tabindex="-1">Ready to send</legend>
+              <ul class="summary">
+                <li><span class="summary__key">Event</span><span class="summary__value" data-summary="event">—</span></li>
+                <li><span class="summary__key">Date</span><span class="summary__value" data-summary="date">—</span></li>
+                <li><span class="summary__key">Guests</span><span class="summary__value" data-summary="guests">—</span></li>
+              </ul>
+              <div class="field">
+                <label class="field__label" for="sender-name">Your name <span aria-hidden="true">(optional)</span></label>
+                <input class="input" type="text" id="sender-name" name="name" autocomplete="name" placeholder="So we know who we are replying to">
+              </div>
+              <div class="planner__actions">
+                <button class="btn btn--back" type="button" data-action="back">Back</button>
+                <button class="btn btn--gold" type="submit">Send on WhatsApp</button>
+              </div>
+              <p class="planner__note">WhatsApp opens with your details already written in. Nothing is sent until you press send there. Prefer to talk? Call <a href="tel:+2347088223918">0708&nbsp;822&nbsp;3918</a>.</p>
+            </fieldset>
+          </form>
+
+          <noscript>
+            <p class="planner__note">The date checker needs JavaScript. Message us directly on
+              <a href="https://wa.me/2347088223918?text=Hello%20Crown%20Plaza%2C%20I%27d%20like%20to%20enquire%20about%20booking%20the%20hall.">WhatsApp</a>
+              or call <a href="tel:+2347088223918">0708&nbsp;822&nbsp;3918</a> instead.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VISIT ================= -->
+    <section class="section section--white" id="visit" aria-labelledby="visit-title">
+      <div class="u-container visit-layout">
+        <div class="visit-card">
+          <p class="eyebrow">Visit</p>
+          <h2 id="visit-title">Come and see the room</h2>
+          <p class="lede">It is easier to decide once you have stood in the hall and looked down from the gallery. Viewings are free — message us to arrange one.</p>
+
+          <address class="address">
+            157 Ijesha Road, Itire<br>
+            Surulere, Lagos 101241
+          </address>
+
+          <div class="btn-row">
+            <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Crown+Plaza+Events+Centre%2C+157+Ijesha+Rd%2C+Itire%2C+Surulere%2C+Lagos" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5"/></svg>
+              Get directions
+            </a>
+            <a class="btn btn--outline" href="https://wa.me/2347088223918?text=Hello%20Crown%20Plaza%2C%20I%27d%20like%20to%20arrange%20a%20viewing%20of%20the%20hall." target="_blank" rel="noopener">Arrange a viewing</a>
+          </div>
+
+          <dl class="hours">
+            <div><dt>Monday – Friday</dt><dd>8:00 – 18:30</dd></div>
+            <div><dt>Saturday</dt><dd>8:00 – 18:00</dd></div>
+            <div><dt>Sunday</dt><dd>By arrangement</dd></div>
+          </dl>
+          <p class="hours-note">These are viewing and enquiry hours. Hire times are confirmed with your booking.</p>
+        </div>
+
+        <div>
+          <div class="map-frame">
+            <iframe
+              title="Map showing Crown Plaza Events Centre at 157 Ijesha Road, Itire, Surulere, Lagos"
+              src="https://www.google.com/maps?q=Crown%20Plaza%20Events%20Centre%2C%20157%20Ijesha%20Rd%2C%20Itire%2C%20Surulere%2C%20Lagos&amp;z=16&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen></iframe>
+          </div>
+          <div class="visit-meta">
+            <span>On Ijesha Road, Itire — a short drive from Ogunlana Drive and Itire Market.</span>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Crown+Plaza+Events+Centre+157+Ijesha+Rd+Itire+Lagos" target="_blank" rel="noopener">Open in Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section section--paper" id="questions" aria-labelledby="questions-title">
+      <div class="u-container">
+        <div class="split split--sticky">
+          <div class="split__aside">
+            <p class="eyebrow">Questions</p>
+            <h2 class="h-aside" id="questions-title">The things people ask before booking</h2>
+          </div>
+
+          <div class="faq reveal">
+            <details>
+              <summary>How many guests can the hall take?<span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__body">
+                <p>Up to 500 seated, and the real number depends on your layout: round tables use more floor space than theatre rows. Tell us the arrangement you have in mind and we will confirm exactly what fits — that is also why we quote per layout rather than from a fixed list.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Can we bring our own caterer and decorator?<span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__body">
+                <p>Tell us who you are working with when you enquire and we will confirm access times for your caterer, décor team and any equipment they are bringing, so everything is set before your guests arrive.</p>
+              </div>
+            </details>
+            <details>
+              <summary>What happens when there is a power cut?<span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__body">
+                <p>Standby generators take over within seconds, keeping the sound, lighting and cooling running. A reception should not stop because the grid did.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Can we come and see the hall first?<span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__body">
+                <p>Please do. Viewings are free and usually take twenty minutes: you see the hall, the gallery and the meeting hall, and we answer everything on the spot. Message us to pick a time between 8:00 and 18:30 on weekdays, or up to 18:00 on Saturdays.</p>
+              </div>
+            </details>
+            <details>
+              <summary>How do I hold a date?<span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__body">
+                <p>Message us on WhatsApp with your date and guest count. We check the calendar, confirm what is available and walk you through the booking and payment steps. Your date is secured once the booking is completed with the office.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section section--navy contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact__bg" aria-hidden="true">
+        <img src="assets/img/venue/blue-hall-960.webp" srcset="assets/img/venue/blue-hall-960.webp 960w, assets/img/venue/blue-hall-1280.webp 1280w" sizes="100vw" width="1500" height="1000" loading="lazy" decoding="async" alt="">
+      </div>
+      <div class="u-container contact__inner">
+        <div>
+          <p class="eyebrow">Enquiries</p>
+          <h2 id="contact-title">Tell us your date.</h2>
+          <p class="contact__lede">WhatsApp is how most of our clients book — it reaches the office directly. If you would rather talk, the phone rings during viewing hours.</p>
+          <div class="btn-row">
+            <a class="btn btn--gold" href="https://wa.me/2347088223918?text=Hello%20Crown%20Plaza%2C%20I%27d%20like%20to%20check%20a%20date%20and%20get%20a%20price%20for%20the%20hall." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.9 9.9 0 0 0 4.68 1.2h.01c5.43 0 9.84-4.4 9.84-9.84 0-2.63-1.02-5.1-2.88-6.96A9.78 9.78 0 0 0 12.04 2Zm0 17.94h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.1.81.83-3.03-.19-.31a8.16 8.16 0 0 1-1.25-4.24c0-4.52 3.68-8.2 8.2-8.2 2.19 0 4.25.86 5.8 2.4a8.15 8.15 0 0 1 2.4 5.8c0 4.52-3.68 8.2-8.2 8.2Zm4.5-6.14c-.25-.13-1.46-.72-1.69-.8-.23-.09-.4-.13-.56.12-.17.25-.64.8-.79.96-.14.17-.29.19-.54.06-.25-.12-1.05-.38-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.42.06-.64.31-.22.25-.84.82-.84 2s.86 2.32.98 2.48c.12.17 1.7 2.6 4.12 3.64.58.25 1.03.4 1.38.51.58.19 1.11.16 1.53.1.46-.07 1.42-.58 1.62-1.14.2-.56.2-1.04.14-1.14-.06-.1-.23-.16-.48-.29Z"/></svg>
+              Message on WhatsApp
+            </a>
+            <a class="btn btn--on-dark" href="tel:+2347088223918">Call&nbsp;0708&nbsp;822&nbsp;3918</a>
+          </div>
+        </div>
+
+        <div class="contact__panel">
+          <dl>
+            <div>
+              <dt>Address</dt>
+              <dd>157 Ijesha Road, Itire<br>Surulere, Lagos 101241</dd>
+            </div>
+            <div>
+              <dt>Phone &amp; WhatsApp</dt>
+              <dd><a href="tel:+2347088223918">+234&nbsp;708&nbsp;822&nbsp;3918</a></dd>
+            </div>
+            <div>
+              <dt>Viewing hours</dt>
+              <dd>Mon–Fri 8:00–18:30<br>Saturday 8:00–18:00</dd>
+            </div>
+            <div>
+              <dt>Getting here</dt>
+              <dd><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Crown+Plaza+Events+Centre%2C+157+Ijesha+Rd%2C+Itire%2C+Surulere%2C+Lagos" target="_blank" rel="noopener">Open directions on Google Maps</a></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="u-container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/img/logo.png" width="160" height="160" alt="" loading="lazy">
+            <span>Crown Plaza<br>Events Centre</span>
+          </div>
+          <p class="footer-about">A two-level event centre on Ijesha Road, Itire — hall, gallery and meeting hall under one roof.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="#venue">The venue</a></li>
+            <li><a href="#spaces">The spaces</a></li>
+            <li><a href="#availability">Availability</a></li>
+            <li><a href="#visit">Visit</a></li>
+            <li><a href="#questions">Questions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Find us</h3>
+          <address>
+            157 Ijesha Road, Itire<br>
+            Surulere, Lagos 101241<br>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Crown+Plaza+Events+Centre%2C+157+Ijesha+Rd%2C+Itire%2C+Surulere%2C+Lagos" target="_blank" rel="noopener">Directions</a>
+          </address>
+        </div>
+
+        <div class="footer-col">
+          <h3>Enquire</h3>
+          <ul>
+            <li><a href="tel:+2347088223918">0708&nbsp;822&nbsp;3918</a></li>
+            <li><a href="https://wa.me/2347088223918?text=Hello%20Crown%20Plaza%2C%20I%27d%20like%20to%20enquire%20about%20booking%20the%20hall." target="_blank" rel="noopener">WhatsApp</a></li>
+            <li>Mon–Fri 8:00–18:30</li>
+            <li>Sat 8:00–18:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Crown Plaza Events Centre. All rights reserved.</p>
+        <p>Photographs show example room set-ups for the hall.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/2347088223918?text=Hello%20Crown%20Plaza%2C%20I%27d%20like%20to%20enquire%20about%20booking%20the%20hall." target="_blank" rel="noopener" aria-label="Chat with Crown Plaza Events Centre on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.9 9.9 0 0 0 4.68 1.2h.01c5.43 0 9.84-4.4 9.84-9.84 0-2.63-1.02-5.1-2.88-6.96A9.78 9.78 0 0 0 12.04 2Zm0 17.94h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.1.81.83-3.03-.19-.31a8.16 8.16 0 0 1-1.25-4.24c0-4.52 3.68-8.2 8.2-8.2 2.19 0 4.25.86 5.8 2.4a8.15 8.15 0 0 1 2.4 5.8c0 4.52-3.68 8.2-8.2 8.2Zm4.5-6.14c-.25-.13-1.46-.72-1.69-.8-.23-.09-.4-.13-.56.12-.17.25-.64.8-.79.96-.14.17-.29.19-.54.06-.25-.12-1.05-.38-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.42.06-.64.31-.22.25-.84.82-.84 2s.86 2.32.98 2.48c.12.17 1.7 2.6 4.12 3.64.58.25 1.03.4 1.38.51.58.19 1.11.16 1.53.1.46-.07 1.42-.58 1.62-1.14.2-.56.2-1.04.14-1.14-.06-.1-.23-.16-.48-.29Z"/></svg>
+  </a>
+
+  <script src="assets/js/site.js" defer></script>
+</body>
 </html>
